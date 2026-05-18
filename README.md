@@ -24,8 +24,7 @@
 ---
 
 ## 📈 Goals
-
-- Become a Data Analyst  
+  
 - Build real-world projects  
 - Continuously improve my skills  
 
@@ -33,4 +32,6 @@
 
 ## 📫 Contact
 
-- LinkedIn: (add your link here)
+- LinkedIn: www.linkedin.com/in/robertoturibio
+
+
